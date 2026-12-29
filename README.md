@@ -1,0 +1,7 @@
+# Horse Board
+
+A board for keeping track of the horses at Kualoa Ranch.
+
+- Companion spreadsheet: `horse-board-sheet.xlsx` and `horse-sheet-template.csv`
+
+Live: https://sabertoothlyon.github.io/horseboard/
