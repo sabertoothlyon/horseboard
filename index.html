@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script id="ktheme-early">(function(){try{var v=localStorage.getItem('ktheme-'+location.pathname);if(v&&v!=='original')document.documentElement.setAttribute('data-ktheme',v)}catch(e){}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Horse Board</title>
@@ -53,6 +53,34 @@ footer{min-height:2.6vh;display:flex;justify-content:space-between;align-items:c
 #panel button{margin-top:.4em;padding:.4em 1em;font:inherit;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer}
 .hint{grid-column:1/-1;color:var(--mute);font-size:.85rem}
 @media (max-aspect-ratio:1/1){#app{height:auto;min-height:100vh;overflow:visible}.cols{grid-template-columns:1fr}header{flex-direction:column}.heat{align-self:stretch}.names{overflow:visible}#panel{grid-template-columns:1fr}}
+</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&family=Yellowtail&display=swap" rel="stylesheet">
+<style id="ktheme-css">
+#ktheme-picker{position:fixed;right:10px;bottom:10px;z-index:2147483000;display:flex;gap:6px;align-items:center;background:rgba(5,9,17,.88);border:1px solid rgba(0,212,255,.45);color:#e8f6ff;padding:6px 8px;font-family:"Share Tech Mono",monospace;font-size:12px;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+#ktheme-picker select{background:#001423;color:#e8f6ff;border:1px solid rgba(0,212,255,.5);font:inherit;padding:3px}
+html[data-ktheme="vessel"] body{background:#050911!important;color:#e8f6ff!important;font-family:"Rajdhani",system-ui,sans-serif!important}
+html[data-ktheme="vessel"] body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:2147482000;background:linear-gradient(rgba(0,212,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,.055) 1px,transparent 1px),repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.16) 3px 4px);background-size:44px 44px,44px 44px,100% 4px}
+html[data-ktheme="vessel"] h1,html[data-ktheme="vessel"] h2,html[data-ktheme="vessel"] h3{font-family:"Orbitron",sans-serif!important;color:#00f0ff!important;letter-spacing:.08em;text-shadow:0 0 12px rgba(0,240,255,.45)}
+html[data-ktheme="vessel"] button,html[data-ktheme="vessel"] input,html[data-ktheme="vessel"] select,html[data-ktheme="vessel"] textarea{border-color:rgba(0,212,255,.5)!important;font-family:"Share Tech Mono",monospace!important}
+html[data-ktheme="pirate"] body{background:#f3e5c3!important;color:#3b2a18!important;font-family:Georgia,serif!important}
+html[data-ktheme="pirate"] h1,html[data-ktheme="pirate"] h2,html[data-ktheme="pirate"] h3{font-family:Georgia,serif!important;color:#5a3d16!important;letter-spacing:.03em}
+html[data-ktheme="vice"] body{background:linear-gradient(160deg,#1b0533,#3d0a54 55%,#0b2a4a)!important;color:#ffe6f7!important;font-family:"Rajdhani",system-ui,sans-serif!important}
+html[data-ktheme="vice"] h1,html[data-ktheme="vice"] h2,html[data-ktheme="vice"] h3{font-family:"Yellowtail",cursive!important;color:#ff71ce!important;text-shadow:0 0 14px rgba(255,113,206,.65);letter-spacing:.02em}
+html[data-ktheme="kualoa"] body{background:#0e2a26!important;color:#eaf5ec!important}
+html[data-ktheme="kualoa"] h1,html[data-ktheme="kualoa"] h2,html[data-ktheme="kualoa"] h3{color:#f2d492!important}
+html[data-ktheme="plain"] body{background:#fff!important;color:#111!important;font-family:system-ui,sans-serif!important}
+html[data-ktheme="plain"] h1,html[data-ktheme="plain"] h2,html[data-ktheme="plain"] h3{color:#111!important;text-shadow:none!important}
+html[data-ktheme="vessel"]{ --bg:#050911;--card:rgba(0,20,35,.94);--ink:#e8f6ff;--mute:#7ab8cc;--line:rgba(0,212,255,.38);--guide:#00f0ff;--y1:#ffaa00;--y2:#ff7a00;--off:#6f93a5;--h0:#2ee66b;--h1:#ffe14d;--h2:#ffaa00;--h3:#ff4444;--hn:#7ab8cc }
+html[data-ktheme="pirate"]{ --bg:#f3e5c3;--card:#fff6dc;--ink:#3b2a18;--mute:#7a5c33;--line:#c9a86a;--guide:#2e6f8e;--y1:#c99700;--y2:#c25e1e;--off:#8a7a5f;--h0:#4f7a3a;--h1:#a88a1e;--h2:#c25e1e;--h3:#a83226;--hn:#8a7a5f }
+html[data-ktheme="vice"]{ --bg:#1b0533;--card:rgba(45,8,70,.94);--ink:#ffe6f7;--mute:#c99ae0;--line:rgba(255,113,206,.45);--guide:#01cdfe;--y1:#fffb96;--y2:#ff9a3d;--off:#9a7ab8;--h0:#05ffa1;--h1:#fffb96;--h2:#ff9a3d;--h3:#ff3860;--hn:#c99ae0 }
+html[data-ktheme="kualoa"]{ --bg:#0e2a26;--card:#143830;--ink:#eaf5ec;--mute:#9fc4ae;--line:#2c5a4c;--guide:#57c7b8;--y1:#f2d492;--y2:#e08a4c;--off:#7fa08e;--h0:#5fd68a;--h1:#e8d06a;--h2:#e08a4c;--h3:#e05a4c;--hn:#9fc4ae }
+html[data-ktheme="plain"]{ --bg:#fff;--card:#fff;--ink:#111;--mute:#555;--line:#ccc;--guide:#2563eb;--y1:#b45309;--y2:#c2410c;--off:#666;--h0:#15803d;--h1:#a16207;--h2:#c2410c;--h3:#b91c1c;--hn:#666 }
+
+html[data-ktheme="vessel"] .clock{font-family:"Orbitron",sans-serif;color:#00f0ff;text-shadow:0 0 18px rgba(0,240,255,.5)}
+html[data-ktheme="vessel"] .col,html[data-ktheme="vessel"] .heat{clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);border-radius:0}
+html[data-ktheme="vessel"] .n{border-radius:3px;font-family:"Share Tech Mono",monospace}
+html[data-ktheme="vessel"] #sub,html[data-ktheme="vessel"] footer,html[data-ktheme="vessel"] .hcap{font-family:"Share Tech Mono",monospace;text-transform:uppercase;letter-spacing:.12em}
 </style>
 </head>
 <body>
@@ -176,6 +204,15 @@ function pullWx(){
 window.addEventListener("resize",fit);
 tick();setInterval(tick,1000);render();pull();pullWx();setInterval(pull,EVERY);setInterval(pullWx,900000);setInterval(render,60000);
 })();
+</script>
+
+<script id="ktheme-js">
+(function(){var KEY='ktheme-'+location.pathname;var cur='original';
+try{cur=localStorage.getItem(KEY)||document.documentElement.getAttribute('data-ktheme')||'original'}catch(e){}
+var wrap=document.createElement('label');wrap.id='ktheme-picker';wrap.innerHTML='THEME <select aria-label="Theme"><option value="original">Original</option><option value="vessel">Vessel Ops</option><option value="pirate">Pirate</option><option value="vice">Vice Sunset</option><option value="kualoa">Kualoa</option><option value="plain">Plain</option></select>';
+document.body.appendChild(wrap);var sel=wrap.querySelector('select');sel.value=cur;
+function apply(v){cur=v;if(v==='original')document.documentElement.removeAttribute('data-ktheme');else document.documentElement.setAttribute('data-ktheme',v);try{localStorage.setItem(KEY,v)}catch(e){}}
+sel.addEventListener('change',function(){apply(sel.value)});apply(cur);})();
 </script>
 </body>
 </html>
