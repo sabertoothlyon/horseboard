@@ -1,6 +1,6 @@
 # Horse Board
 
-![horseboard](assets/cover.jpg)
+![horseboard](assets/cover.svg)
 
 A board for keeping track of the horses at Kualoa Ranch.
 
